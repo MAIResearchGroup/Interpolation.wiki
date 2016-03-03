@@ -13,7 +13,7 @@ Data-Driven Documents
 - [D3.js on Stack Overflow](http://stackoverflow.com/questions/tagged/d3.js)
 - [D3.js Google Group](http://groups.google.com/group/d3-js)
 
-###[[API Reference]]
+###[[Интерполяция]]
 - [[Core]]
 - [[Scales]]
 - [[SVG]]
