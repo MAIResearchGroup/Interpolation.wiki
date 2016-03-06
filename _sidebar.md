@@ -1,27 +1,14 @@
-[[[https://d3js.org/logo.svg|alt="D3js Logo"|height=210px|width=210px]]](https://d3js.org)
+[[https://upload.wikimedia.org/wikibooks/en/b/b5/CurveEditor-CubicInterpolation.png|alt="Inteprolation Lib Logo"|height=140px|width=140px]]
 
-Data-Driven Documents
+Документация
 ===============
 
-- [[Home]] 
-- [[Gallery]] 
-- [[Plugins]] 
-- [[Tutorials]] 
+- [[Home]]  
 - [Examples](http://bl.ocks.org/mbostock)
-
-###Help
-- [D3.js on Stack Overflow](http://stackoverflow.com/questions/tagged/d3.js)
-- [D3.js Google Group](http://groups.google.com/group/d3-js)
 
 ###[[Интерполяция]]
 - [[Core]]
 - [[Scales]]
-- [[SVG]]
-- [[Time]]
-- [[Layouts]]
-- [[Geo]]
-- [[Geometry]]
-- [[Behaviors]]
 
 ###Translations (unofficial)
 - [Русский](/mbostock/d3/wiki/API-Reference-\(русскоязычная-версия\))
