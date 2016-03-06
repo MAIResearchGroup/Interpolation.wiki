@@ -10,5 +10,5 @@
 - [[Core]]
 - [[Scales]]
 
-###Translations (unofficial)
+###Переводы
 - [Русский](/mbostock/d3/wiki/API-Reference-\(русскоязычная-версия\))
