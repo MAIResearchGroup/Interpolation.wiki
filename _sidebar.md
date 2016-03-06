@@ -3,8 +3,8 @@
 Документация
 ===============
 
-- [[Начальная страница]](https://github.com/MAIResearchGroup/Interpolation/wiki/Home)
-- [Примеры](http://bl.ocks.org/mbostock)
+- [Начальная страница](https://github.com/MAIResearchGroup/Interpolation/wiki/Home)
+- [Примеры]
 
 ###[[Интерполяция]]
 - [[Core]]
