@@ -3,7 +3,7 @@
 Документация
 ===============
 
-- [Начальная страница](https://github.com/MAIResearchGroup/Interpolation/wiki/Home)
+- [Начальная страница](/MAIResearchGroup/Interpolation/wiki/Home)
 - [[Примеры]]
 
 ###[[Интерполяция]]
@@ -11,4 +11,4 @@
 - [[Сплайн-интерполяция]]
 
 ###Переводы
-- [Русский](/mbostock/d3/wiki/API-Reference-\(русскоязычная-версия\))
+- [Русский](/MAIResearchGroup/Interpolation/wiki/Home)
