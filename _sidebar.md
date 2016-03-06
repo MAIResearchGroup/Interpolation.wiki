@@ -3,8 +3,8 @@
 Документация
 ===============
 
-- [[Home]]  
-- [Examples](http://bl.ocks.org/mbostock)
+- [[Начальная страница]]  
+- [Примеры](http://bl.ocks.org/mbostock)
 
 ###[[Интерполяция]]
 - [[Core]]
